@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this software repository."
+title: "Lightweight 1D-CNN for Real-Time Human Posture Recognition on Raspberry Pi with Low-Cost IMU Sensor"
+authors:
+  - family-names: "Wu"
+    given-names: "Zhou"
+year: 2026
+type: software
+license: MIT
+abstract: "Code and experimental workflow for a lightweight 1D-CNN posture recognition system using UCI-HAR training, TensorFlow Lite deployment, and Raspberry Pi Zero 2 W edge inference with a low-cost GY-601N1/BMI323 IMU sensor."

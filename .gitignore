@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local outputs
+outputs/*
+!outputs/.gitkeep
+results/*
+!results/README.md
+logs/
+*.log
+
+# Private or large datasets
+data/*
+!data/README.md
+!data/.gitkeep
+/private*/
+/local_imu*/
+/raw_data*/
+/processed_data*/
+*.npy
+*.npz
+
+# Model artifacts are generated locally and are not committed.
+models/*
+!models/README.md
+
+# Downloaded public dataset archives are reproducible and should not be committed.
+UCI HAR Dataset/
+UCI HAR Dataset.zip
+human+activity+recognition+using+smartphones.zip
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
