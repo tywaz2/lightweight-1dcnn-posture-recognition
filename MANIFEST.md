@@ -2,7 +2,7 @@
 
 ## Included
 
-- Cleaned Python source code for UCI-HAR training, evaluation, quantization, Raspberry Pi inference, local IMU CSV processing, fine-tuning, and benchmark scripts.
+- Cleaned Python source code for UCI-HAR training, evaluation, quantization, Raspberry Pi inference, local IMU CSV processing, fine-tuning, and ablation workflow scripts.
 - Archived copy of the original single-file UCI-HAR training script: `src/original_uci_har_training.py`.
 - Model artifact instructions under `models/`, without committed model files.
 - Non-result project figures under `docs/assets/`.

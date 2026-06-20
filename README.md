@@ -33,8 +33,7 @@ The project trains a compact 1D-CNN on the public UCI-HAR benchmark, exports Ten
 |   |   |-- evaluate_custom_imu.py
 |   |   `-- finetune_custom_imu.py
 |   `-- benchmarks/
-|       |-- run_ablation_uci_har.py
-|       `-- benchmark_table7.py
+|       `-- run_ablation_uci_har.py
 |-- models/
 |   `-- README.md
 |-- docs/

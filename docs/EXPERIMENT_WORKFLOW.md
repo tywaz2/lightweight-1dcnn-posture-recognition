@@ -142,20 +142,7 @@ python src/benchmarks/run_ablation_uci_har.py \
   --out outputs/ablation/uci_har_table11_results.json
 ```
 
-## 6. Baseline comparison
-
-The baseline script in `src/benchmarks/benchmark_table7.py` reproduces the PyTorch-side comparison workflow used for SVM, LSTM, DeepConvLSTM, and TinyHAR.
-
-DeepConvLSTM and TinyHAR require their original external model source directories. If those external repositories are not available, run only the built-in baselines:
-
-```bash
-python src/benchmarks/benchmark_table7.py \
-  --data-root "data/UCI HAR Dataset" \
-  --models svm lstm \
-  --out outputs/table7_builtin_baselines.json
-```
-
-## 7. Release policy
+## 6. Release policy
 
 Before making the repository public:
 
